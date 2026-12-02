@@ -1,0 +1,26 @@
+id,query,answerable,top_score,returned_before,returned_after,relevant_before,relevant_after
+Q01,Earlier work on solar pumps for farms,True,0.6646683812141418,5,3,3,3
+Q02,Low-cost water filtration for villages,True,0.7294155359268188,5,2,2,2
+Q03,Machine learning for fault detection in motors,True,0.7063414454460144,5,3,3,2
+Q04,How do remote farms report soil dampness without Wi-Fi?,True,0.6914871335029602,5,2,2,2
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,True,0.6333646774291992,5,1,1,1
+Q06,Student-built electronics that tell me when the shuttle will arrive,True,0.5005209445953369,4,1,1,1
+Q07,Can a phone picture tell which disease a crop leaf has?,True,0.728766679763794,5,2,2,2
+Q08,Electric scooter batteries losing capacity after repeated charging,True,0.558976411819458,4,1,1,1
+Q09,Storing rain from campus roofs to use in toilets,True,0.5943796634674072,5,2,1,1
+Q10,Recent 2025 research on leaf disease models that explain their decisions,True,0.4702345132827759,2,1,1,1
+Q11,Extracting useful energy from a diesel exhaust,True,0.6181743144989014,5,1,1,1
+Q12,Which storm drains flood first after heavy rain in a city?,True,0.6248825192451477,5,1,1,1
+Q13,Examples of searching engineering papers when the wording is different,True,0.549351692199707,5,1,1,1
+Q14,Computer models that predict arrival times using past bus journeys,True,0.7672377824783325,5,1,1,1
+Q15,Keeping medicines cold while transporting them in hot weather,True,0.4873504638671875,5,1,1,1
+Q16,Using building rubble as aggregate in new concrete,True,0.6936618685722351,5,1,1,1
+Q17,Helpdesk answers that point students to the original handbook section,True,0.4297533333301544,5,0,1,0
+Q18,Using a wetland to clean wastewater from a housing block,True,0.6867334842681885,5,2,1,1
+Q19,Finding bearing defects from the way a pump shakes,True,0.5871099233627319,5,1,1,1
+Q20,Reducing how often remote monitoring nodes listen to the radio,True,0.4531673192977905,5,0,1,0
+Q21,How do tide gauges measure sea-level rise in the Arctic?,False,0.34786349534988403,5,0,0,0
+Q22,Where are the studies on cataloguing painted Roman pottery?,False,0.16457302868366241,5,0,0,0
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,False,0.31153780221939087,5,0,0,0
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,False,0.5872039794921875,5,1,0,0
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,False,0.3076363205909729,5,0,0,0

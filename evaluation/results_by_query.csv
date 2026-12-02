@@ -1,0 +1,301 @@
+id,query,k,strategy,filters,relevant_ids,returned,retrieved_ids,precision,recall,reciprocal_rank
+Q01,Earlier work on solar pumps for farms,3,unfiltered,"{""department"": ""Mechanical""}",M01 M02 M03,3,E03 M02 E01,0.3333333333333333,0.3333333333333333,0.5
+Q01,Earlier work on solar pumps for farms,3,pre,"{""department"": ""Mechanical""}",M01 M02 M03,3,M02 M03 M01,1.0,1.0,1.0
+Q01,Earlier work on solar pumps for farms,3,post,"{""department"": ""Mechanical""}",M01 M02 M03,1,M02,0.3333333333333333,0.3333333333333333,1.0
+Q01,Earlier work on solar pumps for farms,5,unfiltered,"{""department"": ""Mechanical""}",M01 M02 M03,5,E03 M02 E01 M03 E02,0.4,0.6666666666666666,0.5
+Q01,Earlier work on solar pumps for farms,5,pre,"{""department"": ""Mechanical""}",M01 M02 M03,5,M02 M03 M01 M12 M05,0.6,1.0,1.0
+Q01,Earlier work on solar pumps for farms,5,post,"{""department"": ""Mechanical""}",M01 M02 M03,2,M02 M03,0.4,0.6666666666666666,1.0
+Q01,Earlier work on solar pumps for farms,10,unfiltered,"{""department"": ""Mechanical""}",M01 M02 M03,10,E03 M02 E01 M03 E02 M01 C07 M12 M05 M11,0.3,1.0,0.5
+Q01,Earlier work on solar pumps for farms,10,pre,"{""department"": ""Mechanical""}",M01 M02 M03,10,M02 M03 M01 M12 M05 M11 M08 M04 M06 M09,0.3,1.0,1.0
+Q01,Earlier work on solar pumps for farms,10,post,"{""department"": ""Mechanical""}",M01 M02 M03,6,M02 M03 M01 M12 M05 M11,0.3,1.0,1.0
+Q01,Earlier work on solar pumps for farms,20,unfiltered,"{""department"": ""Mechanical""}",M01 M02 M03,20,E03 M02 E01 M03 E02 M01 C07 M12 M05 M11 R01 E11 C02 E04 R02 E09 E06 C01 R07 R12,0.15,1.0,0.5
+Q01,Earlier work on solar pumps for farms,20,pre,"{""department"": ""Mechanical""}",M01 M02 M03,11,M02 M03 M01 M12 M05 M11 M08 M04 M06 M09 M07,0.15,1.0,1.0
+Q01,Earlier work on solar pumps for farms,20,post,"{""department"": ""Mechanical""}",M01 M02 M03,6,M02 M03 M01 M12 M05 M11,0.15,1.0,1.0
+Q02,Low-cost water filtration for villages,3,unfiltered,"{""department"": ""Civil""}",C01 C02,3,C01 C02 C09,0.6666666666666666,1.0,1.0
+Q02,Low-cost water filtration for villages,3,pre,"{""department"": ""Civil""}",C01 C02,3,C01 C02 C09,0.6666666666666666,1.0,1.0
+Q02,Low-cost water filtration for villages,3,post,"{""department"": ""Civil""}",C01 C02,3,C01 C02 C09,0.6666666666666666,1.0,1.0
+Q02,Low-cost water filtration for villages,5,unfiltered,"{""department"": ""Civil""}",C01 C02,5,C01 C02 C09 M01 E03,0.4,1.0,1.0
+Q02,Low-cost water filtration for villages,5,pre,"{""department"": ""Civil""}",C01 C02,5,C01 C02 C09 C05 C07,0.4,1.0,1.0
+Q02,Low-cost water filtration for villages,5,post,"{""department"": ""Civil""}",C01 C02,3,C01 C02 C09,0.4,1.0,1.0
+Q02,Low-cost water filtration for villages,10,unfiltered,"{""department"": ""Civil""}",C01 C02,10,C01 C02 C09 M01 E03 C05 C07 E02 C03 M02,0.2,1.0,1.0
+Q02,Low-cost water filtration for villages,10,pre,"{""department"": ""Civil""}",C01 C02,10,C01 C02 C09 C05 C07 C03 C10 C04 C12 C08,0.2,1.0,1.0
+Q02,Low-cost water filtration for villages,10,post,"{""department"": ""Civil""}",C01 C02,6,C01 C02 C09 C05 C07 C03,0.2,1.0,1.0
+Q02,Low-cost water filtration for villages,20,unfiltered,"{""department"": ""Civil""}",C01 C02,20,C01 C02 C09 M01 E03 C05 C07 E02 C03 M02 R07 R01 C10 M12 M06 E04 R02 M11 M03 C04,0.1,1.0,1.0
+Q02,Low-cost water filtration for villages,20,pre,"{""department"": ""Civil""}",C01 C02,11,C01 C02 C09 C05 C07 C03 C10 C04 C12 C08 C06,0.1,1.0,1.0
+Q02,Low-cost water filtration for villages,20,post,"{""department"": ""Civil""}",C01 C02,8,C01 C02 C09 C05 C07 C03 C10 C04,0.1,1.0,1.0
+Q03,Machine learning for fault detection in motors,3,unfiltered,{},S01 S02 R06,3,S01 S02 E07,0.6666666666666666,0.6666666666666666,1.0
+Q03,Machine learning for fault detection in motors,3,pre,{},S01 S02 R06,3,S01 S02 E07,0.6666666666666666,0.6666666666666666,1.0
+Q03,Machine learning for fault detection in motors,3,post,{},S01 S02 R06,3,S01 S02 E07,0.6666666666666666,0.6666666666666666,1.0
+Q03,Machine learning for fault detection in motors,5,unfiltered,{},S01 S02 R06,5,S01 S02 E07 R06 M04,0.6,1.0,1.0
+Q03,Machine learning for fault detection in motors,5,pre,{},S01 S02 R06,5,S01 S02 E07 R06 M04,0.6,1.0,1.0
+Q03,Machine learning for fault detection in motors,5,post,{},S01 S02 R06,5,S01 S02 E07 R06 M04,0.6,1.0,1.0
+Q03,Machine learning for fault detection in motors,10,unfiltered,{},S01 S02 R06,10,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06,0.3,1.0,1.0
+Q03,Machine learning for fault detection in motors,10,pre,{},S01 S02 R06,10,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06,0.3,1.0,1.0
+Q03,Machine learning for fault detection in motors,10,post,{},S01 S02 R06,10,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06,0.3,1.0,1.0
+Q03,Machine learning for fault detection in motors,20,unfiltered,{},S01 S02 R06,20,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06 S04 R11 M06 E01 M02 S11 S12 S08 M09 E02,0.15,1.0,1.0
+Q03,Machine learning for fault detection in motors,20,pre,{},S01 S02 R06,20,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06 S04 R11 M06 E01 M02 S11 S12 S08 M09 E02,0.15,1.0,1.0
+Q03,Machine learning for fault detection in motors,20,post,{},S01 S02 R06,20,S01 S02 E07 R06 M04 S05 M12 R03 C12 E06 S04 R11 M06 E01 M02 S11 S12 S08 M09 E02,0.15,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,3,unfiltered,"{""department"": ""ECE""}",R01 R02,3,R02 R01 R05,0.6666666666666666,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,3,pre,"{""department"": ""ECE""}",R01 R02,3,R02 R01 R05,0.6666666666666666,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,3,post,"{""department"": ""ECE""}",R01 R02,3,R02 R01 R05,0.6666666666666666,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,5,unfiltered,"{""department"": ""ECE""}",R01 R02,5,R02 R01 R05 R07 E06,0.4,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,5,pre,"{""department"": ""ECE""}",R01 R02,5,R02 R01 R05 R07 R06,0.4,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,5,post,"{""department"": ""ECE""}",R01 R02,4,R02 R01 R05 R07,0.4,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,10,unfiltered,"{""department"": ""ECE""}",R01 R02,10,R02 R01 R05 R07 E06 C09 S04 R06 R12 M11,0.2,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,10,pre,"{""department"": ""ECE""}",R01 R02,10,R02 R01 R05 R07 R06 R12 R11 R03 R09 R08,0.2,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,10,post,"{""department"": ""ECE""}",R01 R02,6,R02 R01 R05 R07 R06 R12,0.2,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,20,unfiltered,"{""department"": ""ECE""}",R01 R02,20,R02 R01 R05 R07 E06 C09 S04 R06 R12 M11 S05 C01 E03 C10 C05 R11 E02 M04 R03 S01,0.1,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,20,pre,"{""department"": ""ECE""}",R01 R02,11,R02 R01 R05 R07 R06 R12 R11 R03 R09 R08 R04,0.1,1.0,1.0
+Q04,How do remote farms report soil dampness without Wi-Fi?,20,post,"{""department"": ""ECE""}",R01 R02,8,R02 R01 R05 R07 R06 R12 R11 R03,0.1,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,3,unfiltered,{},C06,3,C06 C10 C02,0.3333333333333333,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,3,pre,{},C06,3,C06 C10 C02,0.3333333333333333,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,3,post,{},C06,3,C06 C10 C02,0.3333333333333333,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,5,unfiltered,{},C06,5,C06 C10 C02 C04 R05,0.2,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,5,pre,{},C06,5,C06 C10 C02 C04 R05,0.2,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,5,post,{},C06,5,C06 C10 C02 C04 R05,0.2,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,10,unfiltered,{},C06,10,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11,0.1,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,10,pre,{},C06,10,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11,0.1,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,10,post,{},C06,10,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11,0.1,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,20,unfiltered,{},C06,20,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11 S11 E03 S08 S02 M04 C08 E12 C09 M07 S01,0.05,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,20,pre,{},C06,20,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11 S11 E03 S08 S02 M04 C08 E12 C09 M07 S01,0.05,1.0,1.0
+Q05,A low-cost way to keep brick classrooms from failing in earthquakes,20,post,{},C06,20,C06 C10 C02 C04 R05 C05 C12 R03 E07 M11 S11 E03 S08 S02 M04 C08 E12 C09 M07 S01,0.05,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,3,unfiltered,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,3,R04 S07 E09,0.3333333333333333,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,3,pre,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,3,R04 R11 R07,0.3333333333333333,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,3,post,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,1,R04,0.3333333333333333,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,5,unfiltered,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,5,R04 S07 E09 R11 R09,0.2,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,5,pre,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,4,R04 R11 R07 R01,0.2,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,5,post,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,2,R04 R11,0.2,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,10,unfiltered,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,10,R04 S07 E09 R11 R09 R06 E12 E05 R12 S06,0.1,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,10,pre,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,4,R04 R11 R07 R01,0.1,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,10,post,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,2,R04 R11,0.1,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,20,unfiltered,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,20,R04 S07 E09 R11 R09 R06 E12 E05 R12 S06 M08 R07 E03 C05 R02 R03 S03 R01 S01 E07,0.05,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,20,pre,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,4,R04 R11 R07 R01,0.05,1.0,1.0
+Q06,Student-built electronics that tell me when the shuttle will arrive,20,post,"{""department"": ""ECE"", ""doc_type"": ""project""}",R04,4,R04 R11 R07 R01,0.05,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,3,unfiltered,{},S04 S05,3,S05 S04 R02,0.6666666666666666,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,3,pre,{},S04 S05,3,S05 S04 R02,0.6666666666666666,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,3,post,{},S04 S05,3,S05 S04 R02,0.6666666666666666,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,5,unfiltered,{},S04 S05,5,S05 S04 R02 R01 S01,0.4,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,5,pre,{},S04 S05,5,S05 S04 R02 R01 S01,0.4,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,5,post,{},S04 S05,5,S05 S04 R02 R01 S01,0.4,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,10,unfiltered,{},S04 S05,10,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05,0.2,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,10,pre,{},S04 S05,10,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05,0.2,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,10,post,{},S04 S05,10,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05,0.2,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,20,unfiltered,{},S04 S05,20,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05 C08 S02 C07 C10 E09 S12 R04 S08 M05 M01,0.1,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,20,pre,{},S04 S05,20,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05 C08 S02 C07 C10 E09 S12 R04 S08 M05 M01,0.1,1.0,1.0
+Q07,Can a phone picture tell which disease a crop leaf has?,20,post,{},S04 S05,20,S05 S04 R02 R01 S01 R03 C03 M11 E07 C05 C08 S02 C07 C10 E09 S12 R04 S08 M05 M01,0.1,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,3,unfiltered,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,3,E05 E09 E08,0.3333333333333333,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,3,pre,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,3,E05 E04 E02,0.3333333333333333,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,3,post,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,1,E05,0.3333333333333333,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,5,unfiltered,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,5,E05 E09 E08 M08 E04,0.2,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,5,pre,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,4,E05 E04 E02 E12,0.2,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,5,post,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,2,E05 E04,0.2,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,10,unfiltered,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,10,E05 E09 E08 M08 E04 E11 R12 C04 C12 E02,0.1,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,10,pre,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,4,E05 E04 E02 E12,0.1,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,10,post,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,3,E05 E04 E02,0.1,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,20,unfiltered,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,20,E05 E09 E08 M08 E04 E11 R12 C04 C12 E02 E03 M09 M02 M06 M05 E06 C05 R02 M03 S02,0.05,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,20,pre,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,4,E05 E04 E02 E12,0.05,1.0,1.0
+Q08,Electric scooter batteries losing capacity after repeated charging,20,post,"{""department"": ""Electrical"", ""year_from"": 2024}",E05,3,E05 E04 E02,0.05,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,3,unfiltered,{},C05,3,C05 C10 C09,0.3333333333333333,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,3,pre,{},C05,3,C05 C10 C09,0.3333333333333333,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,3,post,{},C05,3,C05 C10 C09,0.3333333333333333,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,5,unfiltered,{},C05,5,C05 C10 C09 S12 C03,0.2,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,5,pre,{},C05,5,C05 C10 C09 S12 C03,0.2,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,5,post,{},C05,5,C05 C10 C09 S12 C03,0.2,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,10,unfiltered,{},C05,10,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05,0.1,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,10,pre,{},C05,10,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05,0.1,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,10,post,{},C05,10,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05,0.1,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,20,unfiltered,{},C05,20,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05 E03 M01 E09 C07 E02 M08 R07 C01 S09 C12,0.05,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,20,pre,{},C05,20,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05 E03 M01 E09 C07 E02 M08 R07 C01 S09 C12,0.05,1.0,1.0
+Q09,Storing rain from campus roofs to use in toilets,20,post,{},C05,20,C05 C10 C09 S12 C03 C02 C04 R02 R05 M05 E03 M01 E09 C07 E02 M08 R07 C01 S09 C12,0.05,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,3,unfiltered,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,3,S04 S05 R02,0.3333333333333333,1.0,0.5
+Q10,Recent 2025 research on leaf disease models that explain their decisions,3,pre,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,2,S05 E04,0.3333333333333333,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,3,post,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,1,S05,0.3333333333333333,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,5,unfiltered,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,5,S04 S05 R02 C05 S12,0.2,1.0,0.5
+Q10,Recent 2025 research on leaf disease models that explain their decisions,5,pre,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,2,S05 E04,0.2,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,5,post,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,1,S05,0.2,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,10,unfiltered,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,10,S04 S05 R02 C05 S12 R01 M11 C09 C03 C07,0.1,1.0,0.5
+Q10,Recent 2025 research on leaf disease models that explain their decisions,10,pre,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,2,S05 E04,0.1,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,10,post,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,1,S05,0.1,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,20,unfiltered,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,20,S04 S05 R02 C05 S12 R01 M11 C09 C03 C07 E04 E11 M05 C08 S07 C10 E09 M08 E02 M03,0.05,1.0,0.5
+Q10,Recent 2025 research on leaf disease models that explain their decisions,20,pre,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,2,S05 E04,0.05,1.0,1.0
+Q10,Recent 2025 research on leaf disease models that explain their decisions,20,post,"{""doc_type"": ""thesis"", ""year_from"": 2025, ""year_to"": 2025}",S05,2,S05 E04,0.05,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,3,unfiltered,{},M06,3,M06 M11 E11,0.3333333333333333,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,3,pre,{},M06,3,M06 M11 E11,0.3333333333333333,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,3,post,{},M06,3,M06 M11 E11,0.3333333333333333,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,5,unfiltered,{},M06,5,M06 M11 E11 C04 E12,0.2,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,5,pre,{},M06,5,M06 M11 E11 C04 E12,0.2,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,5,post,{},M06,5,M06 M11 E11 C04 E12,0.2,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,10,unfiltered,{},M06,10,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02,0.1,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,10,pre,{},M06,10,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02,0.1,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,10,post,{},M06,10,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02,0.1,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,20,unfiltered,{},M06,20,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02 C01 E06 S02 R08 E05 C09 S01 C05 R05 E03,0.05,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,20,pre,{},M06,20,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02 C01 E06 S02 R08 E05 C09 S01 C05 R05 E03,0.05,1.0,1.0
+Q11,Extracting useful energy from a diesel exhaust,20,post,{},M06,20,M06 M11 E11 C04 E12 R07 M08 R12 R06 C02 C01 E06 S02 R08 E05 C09 S01 C05 R05 E03,0.05,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,3,unfiltered,{},C03,3,C03 C05 C10,0.3333333333333333,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,3,pre,{},C03,3,C03 C05 C10,0.3333333333333333,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,3,post,{},C03,3,C03 C05 C10,0.3333333333333333,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,5,unfiltered,{},C03,5,C03 C05 C10 S12 R07,0.2,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,5,pre,{},C03,5,C03 C05 C10 S12 R07,0.2,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,5,post,{},C03,5,C03 C05 C10 S12 R07,0.2,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,10,unfiltered,{},C03,10,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08,0.1,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,10,pre,{},C03,10,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08,0.1,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,10,post,{},C03,10,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08,0.1,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,20,unfiltered,{},C03,20,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08 R02 R01 E08 E03 E02 C02 S05 S04 M06 S07,0.05,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,20,pre,{},C03,20,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08 R02 R01 E08 E03 E02 C02 S05 S04 M06 S07,0.05,1.0,1.0
+Q12,Which storm drains flood first after heavy rain in a city?,20,post,{},C03,20,C03 C05 C10 S12 R07 C09 C07 C01 M01 C08 R02 R01 E08 E03 E02 C02 S05 S04 M06 S07,0.05,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,3,unfiltered,{},S03,3,S03 S08 S11,0.3333333333333333,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,3,pre,{},S03,3,S03 S08 S11,0.3333333333333333,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,3,post,{},S03,3,S03 S08 S11,0.3333333333333333,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,5,unfiltered,{},S03,5,S03 S08 S11 C12 S09,0.2,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,5,pre,{},S03,5,S03 S08 S11 C12 S09,0.2,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,5,post,{},S03,5,S03 S08 S11 C12 S09,0.2,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,10,unfiltered,{},S03,10,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06,0.1,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,10,pre,{},S03,10,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06,0.1,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,10,post,{},S03,10,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06,0.1,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,20,unfiltered,{},S03,20,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06 R04 M06 S01 S05 M07 C08 R08 C04 C07 E07,0.05,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,20,pre,{},S03,20,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06 R04 M06 S01 S05 M07 C08 R08 C04 C07 E07,0.05,1.0,1.0
+Q13,Examples of searching engineering papers when the wording is different,20,post,{},S03,20,S03 S08 S11 C12 S09 C10 C05 S02 C09 S06 R04 M06 S01 S05 M07 C08 R08 C04 C07 E07,0.05,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,3,unfiltered,"{""department"": ""Computer Science""}",S07,3,S07 R04 R11,0.3333333333333333,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,3,pre,"{""department"": ""Computer Science""}",S07,3,S07 S12 S01,0.3333333333333333,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,3,post,"{""department"": ""Computer Science""}",S07,1,S07,0.3333333333333333,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,5,unfiltered,"{""department"": ""Computer Science""}",S07,5,S07 R04 R11 S12 C08,0.2,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,5,pre,"{""department"": ""Computer Science""}",S07,5,S07 S12 S01 S09 S02,0.2,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,5,post,"{""department"": ""Computer Science""}",S07,2,S07 S12,0.2,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,10,unfiltered,"{""department"": ""Computer Science""}",S07,10,S07 R04 R11 S12 C08 R12 C03 S01 E08 C05,0.1,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,10,pre,"{""department"": ""Computer Science""}",S07,10,S07 S12 S01 S09 S02 S08 S04 S06 S03 S05,0.1,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,10,post,"{""department"": ""Computer Science""}",S07,3,S07 S12 S01,0.1,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,20,unfiltered,"{""department"": ""Computer Science""}",S07,20,S07 R04 R11 S12 C08 R12 C03 S01 E08 C05 S09 R05 E05 R07 E12 R03 R02 S02 E06 M06,0.05,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,20,pre,"{""department"": ""Computer Science""}",S07,11,S07 S12 S01 S09 S02 S08 S04 S06 S03 S05 S11,0.05,1.0,1.0
+Q14,Computer models that predict arrival times using past bus journeys,20,post,"{""department"": ""Computer Science""}",S07,5,S07 S12 S01 S09 S02,0.05,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,3,unfiltered,{},M08,3,M08 M05 E12,0.3333333333333333,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,3,pre,{},M08,3,M08 M05 E12,0.3333333333333333,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,3,post,{},M08,3,M08 M05 E12,0.3333333333333333,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,5,unfiltered,{},M08,5,M08 M05 E12 M06 R02,0.2,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,5,pre,{},M08,5,M08 M05 E12 M06 R02,0.2,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,5,post,{},M08,5,M08 M05 E12 M06 R02,0.2,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,10,unfiltered,{},M08,10,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12,0.1,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,10,pre,{},M08,10,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12,0.1,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,10,post,{},M08,10,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12,0.1,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,20,unfiltered,{},M08,20,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12 C02 C05 E05 E08 R05 M09 M07 S03 R11 C10,0.05,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,20,pre,{},M08,20,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12 C02 C05 E05 E08 R05 M09 M07 S03 R11 C10,0.05,1.0,1.0
+Q15,Keeping medicines cold while transporting them in hot weather,20,post,{},M08,20,M08 M05 E12 M06 R02 R08 E09 S12 S07 R12 C02 C05 E05 E08 R05 M09 M07 S03 R11 C10,0.05,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,3,unfiltered,"{""doc_type"": ""thesis""}",C04,3,C04 C06 C12,0.3333333333333333,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,3,pre,"{""doc_type"": ""thesis""}",C04,3,C04 M07 C01,0.3333333333333333,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,3,post,"{""doc_type"": ""thesis""}",C04,1,C04,0.3333333333333333,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,5,unfiltered,"{""doc_type"": ""thesis""}",C04,5,C04 C06 C12 C10 R05,0.2,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,5,pre,"{""doc_type"": ""thesis""}",C04,5,C04 M07 C01 R02 C08,0.2,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,5,post,"{""doc_type"": ""thesis""}",C04,1,C04,0.2,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,10,unfiltered,"{""doc_type"": ""thesis""}",C04,10,C04 C06 C12 C10 R05 M07 S09 C09 M09 M11,0.1,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,10,pre,"{""doc_type"": ""thesis""}",C04,10,C04 M07 C01 R02 C08 S08 M04 R06 S01 M01,0.1,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,10,post,"{""doc_type"": ""thesis""}",C04,2,C04 M07,0.1,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,20,unfiltered,"{""doc_type"": ""thesis""}",C04,20,C04 C06 C12 C10 R05 M07 S09 C09 M09 M11 C03 C05 R11 S03 C02 M05 R01 E05 R03 E12,0.05,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,20,pre,"{""doc_type"": ""thesis""}",C04,16,C04 M07 C01 R02 C08 S08 M04 R06 S01 M01 E08 E04 R08 S05 E01 E11,0.05,1.0,1.0
+Q16,Using building rubble as aggregate in new concrete,20,post,"{""doc_type"": ""thesis""}",C04,2,C04 M07,0.05,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,3,unfiltered,{},S06,3,S06 S11 S03,0.3333333333333333,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,3,pre,{},S06,3,S06 S11 S03,0.3333333333333333,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,3,post,{},S06,3,S06 S11 S03,0.3333333333333333,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,5,unfiltered,{},S06,5,S06 S11 S03 S08 C08,0.2,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,5,pre,{},S06,5,S06 S11 S03 S08 C08,0.2,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,5,post,{},S06,5,S06 S11 S03 S08 C08,0.2,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,10,unfiltered,{},S06,10,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09,0.1,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,10,pre,{},S06,10,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09,0.1,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,10,post,{},S06,10,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09,0.1,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,20,unfiltered,{},S06,20,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09 E03 C06 M09 C07 S07 C10 E12 S05 E08 C02,0.05,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,20,pre,{},S06,20,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09 E03 C06 M09 C07 S07 C10 E12 S05 E08 C02,0.05,1.0,1.0
+Q17,Helpdesk answers that point students to the original handbook section,20,post,{},S06,20,S06 S11 S03 S08 C08 E09 R04 C05 R09 S09 E03 C06 M09 C07 S07 C10 E12 S05 E08 C02,0.05,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,3,unfiltered,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,3,C09 C01 C05,0.3333333333333333,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,3,pre,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,3,C09 C01 C02,0.3333333333333333,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,3,post,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,2,C09 C01,0.3333333333333333,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,5,unfiltered,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,5,C09 C01 C05 C02 C10,0.2,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,5,pre,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,5,C09 C01 C02 C12 C06,0.2,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,5,post,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,3,C09 C01 C02,0.2,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,10,unfiltered,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,10,C09 C01 C05 C02 C10 E03 M01 C04 C07 C03,0.1,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,10,pre,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,5,C09 C01 C02 C12 C06,0.1,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,10,post,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,3,C09 C01 C02,0.1,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,20,unfiltered,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,20,C09 C01 C05 C02 C10 E03 M01 C04 C07 C03 E02 E01 M02 M06 C12 M03 E06 E04 S08 R02,0.05,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,20,pre,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,5,C09 C01 C02 C12 C06,0.05,1.0,1.0
+Q18,Using a wetland to clean wastewater from a housing block,20,post,"{""department"": ""Civil"", ""supervisor"": ""Dr. R. Menon""}",C09,4,C09 C01 C02 C12,0.05,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,3,unfiltered,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,3,M04 M12 S01,0.3333333333333333,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,3,pre,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,3,M04 M12 M03,0.3333333333333333,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,3,post,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,2,M04 M12,0.3333333333333333,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,5,unfiltered,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,5,M04 M12 S01 S02 E07,0.2,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,5,pre,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,5,M04 M12 M03 M02 M01,0.2,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,5,post,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,2,M04 M12,0.2,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,10,unfiltered,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,10,M04 M12 S01 S02 E07 R06 E01 M03 M02 M01,0.1,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,10,pre,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,10,M04 M12 M03 M02 M01 M09 M11 M05 M06 M07,0.1,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,10,post,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,5,M04 M12 M03 M02 M01,0.1,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,20,unfiltered,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,20,M04 M12 S01 S02 E07 R06 E01 M03 M02 M01 E03 M09 E02 C10 C06 C02 S08 M11 R01 C07,0.05,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,20,pre,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,11,M04 M12 M03 M02 M01 M09 M11 M05 M06 M07 M08,0.05,1.0,1.0
+Q19,Finding bearing defects from the way a pump shakes,20,post,"{""access"": ""open"", ""department"": ""Mechanical""}",M04,7,M04 M12 M03 M02 M01 M09 M11,0.05,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,3,unfiltered,{},R12,3,R12 R05 R02,0.3333333333333333,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,3,pre,{},R12,3,R12 R05 R02,0.3333333333333333,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,3,post,{},R12,3,R12 R05 R02,0.3333333333333333,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,5,unfiltered,{},R12,5,R12 R05 R02 R07 R01,0.2,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,5,pre,{},R12,5,R12 R05 R02 R07 R01,0.2,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,5,post,{},R12,5,R12 R05 R02 R07 R01,0.2,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,10,unfiltered,{},R12,10,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06,0.1,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,10,pre,{},R12,10,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06,0.1,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,10,post,{},R12,10,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06,0.1,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,20,unfiltered,{},R12,20,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06 E09 R03 S07 E08 C05 S09 M04 E02 C01 E04,0.05,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,20,pre,{},R12,20,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06 E09 R03 S07 E08 C05 S09 M04 E02 C01 E04,0.05,1.0,1.0
+Q20,Reducing how often remote monitoring nodes listen to the radio,20,post,{},R12,20,R12 R05 R02 R07 R01 R09 R04 R08 R11 E06 E09 R03 S07 E08 C05 S09 M04 E02 C01 E04,0.05,1.0,1.0
+Q21,How do tide gauges measure sea-level rise in the Arctic?,3,unfiltered,{},,3,R07 M12 R01,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,3,pre,{},,3,R07 M12 R01,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,3,post,{},,3,R07 M12 R01,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,5,unfiltered,{},,5,R07 M12 R01 C03 R03,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,5,pre,{},,5,R07 M12 R01 C03 R03,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,5,post,{},,5,R07 M12 R01 C03 R03,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,10,unfiltered,{},,10,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,10,pre,{},,10,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,10,post,{},,10,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,20,unfiltered,{},,20,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05 E02 C12 E01 M01 E06 E03 M03 E11 S12 S06,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,20,pre,{},,20,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05 E02 C12 E01 M01 E06 E03 M03 E11 S12 S06,0.0,,
+Q21,How do tide gauges measure sea-level rise in the Arctic?,20,post,{},,20,R07 M12 R01 C03 R03 M04 C07 C05 C01 M05 E02 C12 E01 M01 E06 E03 M03 E11 S12 S06,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,3,unfiltered,{},,3,C02 S05 M07,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,3,pre,{},,3,C02 S05 M07,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,3,post,{},,3,C02 S05 M07,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,5,unfiltered,{},,5,C02 S05 M07 M09 C12,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,5,pre,{},,5,C02 S05 M07 M09 C12,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,5,post,{},,5,C02 S05 M07 M09 C12,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,10,unfiltered,{},,10,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,10,pre,{},,10,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,10,post,{},,10,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,20,unfiltered,{},,20,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05 S04 C09 E09 M04 R11 C10 S07 S09 C08 R04,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,20,pre,{},,20,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05 S04 C09 E09 M04 R11 C10 S07 S09 C08 R04,0.0,,
+Q22,Where are the studies on cataloguing painted Roman pottery?,20,post,{},,20,C02 S05 M07 M09 C12 C07 E03 C05 M11 M05 S04 C09 E09 M04 R11 C10 S07 S09 C08 R04,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,3,unfiltered,{},,3,C10 C04 C01,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,3,pre,{},,3,C10 C04 C01,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,3,post,{},,3,C10 C04 C01,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,5,unfiltered,{},,5,C10 C04 C01 C09 C03,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,5,pre,{},,5,C10 C04 C01 C09 C03,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,5,post,{},,5,C10 C04 C01 C09 C03,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,10,unfiltered,{},,10,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,10,pre,{},,10,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,10,post,{},,10,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,20,unfiltered,{},,20,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12 M01 S03 S11 M06 M11 C07 E03 S09 S06 C02,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,20,pre,{},,20,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12 M01 S03 S11 M06 M11 C07 E03 S09 S06 C02,0.0,,
+Q23,Which study compares hydraulic fracturing fluids in shale wells?,20,post,{},,20,C10 C04 C01 C09 C03 M12 C06 C05 S08 C12 M01 S03 S11 M06 M11 C07 E03 S09 S06 C02,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,3,unfiltered,{},,3,E05 E09 C12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,3,pre,{},,3,E05 E09 C12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,3,post,{},,3,E05 E09 C12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,5,unfiltered,{},,5,E05 E09 C12 C04 M08,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,5,pre,{},,5,E05 E09 C12 C04 M08,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,5,post,{},,5,E05 E09 C12 C04 M08,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,10,unfiltered,{},,10,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,10,pre,{},,10,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,10,post,{},,10,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,20,unfiltered,{},,20,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12 M05 C05 C02 S09 C01 E03 E02 S06 E11 E06,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,20,pre,{},,20,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12 M05 C05 C02 S09 C01 E03 E02 S06 E11 E06,0.0,,
+Q24,Are there studies on end-of-life recycling of EV lithium batteries?,20,post,{},,20,E05 E09 C12 C04 M08 M06 E08 M09 E04 R12 M05 C05 C02 S09 C01 E03 E02 S06 E11 E06,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,3,unfiltered,{},,3,S11 R11 S06,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,3,pre,{},,3,S11 R11 S06,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,3,post,{},,3,S11 R11 S06,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,5,unfiltered,{},,5,S11 R11 S06 C08 S08,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,5,pre,{},,5,S11 R11 S06 C08 S08,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,5,post,{},,5,S11 R11 S06 C08 S08,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,10,unfiltered,{},,10,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,10,pre,{},,10,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,10,post,{},,10,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,20,unfiltered,{},,20,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04 R12 R03 R04 E07 S02 C12 C06 E06 S09 E09,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,20,pre,{},,20,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04 R12 R03 R04 E07 S02 C12 C06 E06 S09 E09,0.0,,
+Q25,How does automatic invigilator assignment avoid examination timetable clashes?,20,post,{},,20,S11 R11 S06 C08 S08 R09 S07 C10 E08 M04 R12 R03 R04 E07 S02 C12 C06 E06 S09 E09,0.0,,

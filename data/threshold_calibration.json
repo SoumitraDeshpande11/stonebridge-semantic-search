@@ -1,0 +1,42 @@
+[
+  {
+    "query": "How are spellings corrected in Marathi?",
+    "has_relevant_document": true
+  },
+  {
+    "query": "Estimate how many students enter a room with a light beam",
+    "has_relevant_document": true
+  },
+  {
+    "query": "Find rusted reinforcement in an old bridge",
+    "has_relevant_document": true
+  },
+  {
+    "query": "How can we predict light rain with historical weather data?",
+    "has_relevant_document": true
+  },
+  {
+    "query": "Use a pedal-driven device to remove kernels from corn",
+    "has_relevant_document": true
+  },
+  {
+    "query": "Music theory exercises about baroque counterpoint",
+    "has_relevant_document": false
+  },
+  {
+    "query": "Restoring rare books damaged by mould",
+    "has_relevant_document": false
+  },
+  {
+    "query": "Pest management for greenhouse tomatoes",
+    "has_relevant_document": false
+  },
+  {
+    "query": "Operations of offshore desalination platforms",
+    "has_relevant_document": false
+  },
+  {
+    "query": "Social media use by first-year nursing students",
+    "has_relevant_document": false
+  }
+]

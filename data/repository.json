@@ -1,0 +1,602 @@
+[
+  {
+    "id": "C01",
+    "title": "Bio-sand filtration for rural drinking water",
+    "department": "Civil",
+    "year": 2022,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "A household filter packed with locally sourced sand, gravel and charcoal was tested on turbid river water. The trial compared flow rate, material cost and bacterial removal to determine whether village households could maintain the system."
+  },
+  {
+    "id": "C02",
+    "title": "Gravity-fed ceramic filters for village schools",
+    "department": "Civil",
+    "year": 2023,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "The team built a low-cost water purifier for primary schools without reliable electricity. Porous ceramic cartridges reduced turbidity and bacterial contamination and could be replaced locally."
+  },
+  {
+    "id": "C03",
+    "title": "Flood screening of urban drainage networks",
+    "department": "Civil",
+    "year": 2024,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "Rainfall records and a digital elevation model were used to identify junctions where storm drains overflow. The paper compares critical runoff volumes under three land-use assumptions."
+  },
+  {
+    "id": "C04",
+    "title": "Recycled aggregates in low-rise concrete construction",
+    "department": "Civil",
+    "year": 2020,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "Compressive strength and water absorption were measured in concrete mixes made with crushed demolition waste. The study compares structural performance across five replacement ratios."
+  },
+  {
+    "id": "C05",
+    "title": "Harvesting rooftop runoff on a college campus",
+    "department": "Civil",
+    "year": 2021,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "A seasonal rainfall model predicts how much potable water a collection tank can replace. The paper sizes storage for toilets, landscaping and other non-drinking uses."
+  },
+  {
+    "id": "C06",
+    "title": "Seismic bracing of masonry classrooms",
+    "department": "Civil",
+    "year": 2025,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "A scale-frame experiment compared diagonal steel braces on unreinforced masonry in simulated earthquakes. Interstorey drift and retrofit installation cost guided the selection."
+  },
+  {
+    "id": "C07",
+    "title": "Solar lift and tank sizing for a community irrigation scheme",
+    "department": "Civil",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "The project estimates the pumping head, storage volume and panel area needed to supply crop plots from a canal. Water demand and farmer schedules guided the civil design."
+  },
+  {
+    "id": "C08",
+    "title": "Mapping pedestrian hazards around transit stops",
+    "department": "Civil",
+    "year": 2023,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "The thesis analyses footpath gaps, collision reports and crossing distances around bus and rail stations. Field audits produce a priority list for redesigning unsafe walking routes."
+  },
+  {
+    "id": "C09",
+    "title": "Constructed wetlands for decentralised wastewater treatment",
+    "department": "Civil",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "A planted gravel bed treats greywater from a residential block. The experiment measures nutrient removal and tests how residence time affects the treated effluent."
+  },
+  {
+    "id": "C10",
+    "title": "Parking-lot paving with permeable blocks",
+    "department": "Civil",
+    "year": 2021,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. P. Iyer",
+    "abstract": "Students compared drainage and surface deformation across different pavers. Infiltration tests indicate how much ponding the blocks prevent during brief heavy rain."
+  },
+  {
+    "id": "C11",
+    "title": "Village water purification with a sand and ceramic cartridge",
+    "department": "Civil",
+    "year": 2024,
+    "doc_type": "thesis",
+    "access": "restricted",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "This laboratory study explicitly compares inexpensive drinking water filters for villages. It tests a combined slow sand and ceramic cartridge against waterborne bacteria for rural drinking water treatment."
+  },
+  {
+    "id": "C12",
+    "title": "Bridge deck inspection using corrosion potential maps",
+    "department": "Civil",
+    "year": 2020,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. R. Menon",
+    "abstract": "Electrochemical measurements located rusting reinforcement under ageing concrete. Survey results were validated against inspection cores before selecting repair locations."
+  },
+  {
+    "id": "M01",
+    "title": "Photovoltaic pumping for smallholder irrigation",
+    "department": "Mechanical",
+    "year": 2020,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "A standalone PV array drives a centrifugal pump to lift groundwater in daylight. Pump curves, total head and daily flow measurements established the achievable water delivery for crop plots."
+  },
+  {
+    "id": "M02",
+    "title": "Sizing a brushless DC pump for off-grid farms",
+    "department": "Mechanical",
+    "year": 2023,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "A DC motor and submersible pump operated on direct power from solar panels. The prototype was tested at changing sunlight, lift heights and well levels to avoid over-sizing the equipment."
+  },
+  {
+    "id": "M03",
+    "title": "Variable-speed solar pump performance under intermittent sun",
+    "department": "Mechanical",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "Field trials measured flow, shaft efficiency and storage needs for a solar irrigation pump under rapid cloud cover. A variable-speed drive maintained useful delivery at lower irradiance."
+  },
+  {
+    "id": "M04",
+    "title": "Diagnosing bearing wear with vibration spectra",
+    "department": "Mechanical",
+    "year": 2022,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "Accelerometer traces from pump bearings were decomposed into characteristic frequencies. The thesis compares early rolling-element faults with imbalance in a rotating machine."
+  },
+  {
+    "id": "M05",
+    "title": "Phase-change storage for a solar food dryer",
+    "department": "Mechanical",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "Wax-filled thermal panels store daytime heat and release it after sunset. The team measured drying time and product moisture for sliced fruit under variable weather."
+  },
+  {
+    "id": "M06",
+    "title": "Waste heat recovery from a small diesel engine",
+    "department": "Mechanical",
+    "year": 2021,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "An exhaust heat exchanger warms process water while monitoring engine back-pressure. Measurements estimate the useful recovered energy at three operating loads."
+  },
+  {
+    "id": "M07",
+    "title": "Lightweight lattices for additive manufacturing",
+    "department": "Mechanical",
+    "year": 2024,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "Aluminium lattice specimens with different cell shapes were printed and subjected to compressive loading. The thesis reports stiffness, mass and buckling behaviour."
+  },
+  {
+    "id": "M08",
+    "title": "Battery-assisted cooling for vaccine transport",
+    "department": "Mechanical",
+    "year": 2025,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "A portable insulated box uses thermoelectric cooling and a battery to protect temperature-sensitive cargo. The project tests hold time in hot ambient conditions."
+  },
+  {
+    "id": "M09",
+    "title": "Abrasion resistance of recycled conveyor belts",
+    "department": "Mechanical",
+    "year": 2023,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "Rubber blends from scrap conveyor material were subjected to cyclic loading and abrasive wear. The study estimates replacement intervals for material-handling equipment."
+  },
+  {
+    "id": "M10",
+    "title": "Machine learning for motor bearing fault detection",
+    "department": "Mechanical",
+    "year": 2025,
+    "doc_type": "thesis",
+    "access": "restricted",
+    "supervisor": "Dr. V. Rao",
+    "abstract": "A supervised classifier predicts electric motor faults from vibration spectra. The study focuses on bearing fault detection in motor test benches and compares machine learning accuracy across loads."
+  },
+  {
+    "id": "M11",
+    "title": "Human-powered sheller for small farms",
+    "department": "Mechanical",
+    "year": 2021,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "The team designed a pedal-driven device to shell maize with less hand labour. Output rate, broken kernel percentage and fabrication cost were measured in field trials."
+  },
+  {
+    "id": "M12",
+    "title": "Acoustic monitoring of cavitation in centrifugal pumps",
+    "department": "Mechanical",
+    "year": 2022,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. A. Kulkarni",
+    "abstract": "A microphone and pressure sensor recorded acoustic signatures when pump inlet pressure fell. The onset of cavitation was detected across several combinations of flow and speed."
+  },
+  {
+    "id": "E01",
+    "title": "Solar-pump drive design with maximum power point tracking",
+    "department": "Electrical",
+    "year": 2021,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "A photovoltaic array and inverter supply an induction-motor pump during daylight. The controller tracks the panel operating point as sunlight changes and is evaluated on an irrigation load."
+  },
+  {
+    "id": "E02",
+    "title": "Solar irrigation pumps with battery-free inverters",
+    "department": "Electrical",
+    "year": 2024,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "A power electronics prototype runs an irrigation water pump directly from photovoltaic modules. Variable frequency control was assessed during passing clouds and midday operation."
+  },
+  {
+    "id": "E03",
+    "title": "Water pumping from distributed solar panels on farms",
+    "department": "Electrical",
+    "year": 2023,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. S. Bose",
+    "abstract": "Students integrated a solar-powered water pump, DC converter and float switch for a small farm. They recorded energy use and pumped water across different daylight hours."
+  },
+  {
+    "id": "E04",
+    "title": "Voltage balancing for rural microgrids",
+    "department": "Electrical",
+    "year": 2025,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. S. Bose",
+    "abstract": "A controller coordinates rooftop solar, batteries and local loads to keep feeder voltage within bounds. Simulations include islanded operation and rapid changes in demand."
+  },
+  {
+    "id": "E05",
+    "title": "Battery ageing in electric two-wheelers",
+    "department": "Electrical",
+    "year": 2024,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. S. Bose",
+    "abstract": "Lithium-ion cells were cycled under delivery vehicle loads to estimate capacity fade. The paper compares charging temperature, depth of discharge and long-term degradation."
+  },
+  {
+    "id": "E06",
+    "title": "Home energy metering with a smart relay",
+    "department": "Electrical",
+    "year": 2022,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "Current and voltage readings provide a household consumption record. A relay sheds low-priority appliances when demand exceeds a configurable target."
+  },
+  {
+    "id": "E07",
+    "title": "Motor fault signatures in three-phase supply currents",
+    "department": "Electrical",
+    "year": 2021,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "The study detects electrical motor faults from sidebands in measured supply current. An induction machine with known rotor damage provides the laboratory reference."
+  },
+  {
+    "id": "E08",
+    "title": "Optimising placement of electric vehicle charging stations",
+    "department": "Electrical",
+    "year": 2023,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. S. Bose",
+    "abstract": "A feeder model estimates losses and voltage drops caused by simultaneous vehicle charging. Placement is optimised for transformer loading and driver demand."
+  },
+  {
+    "id": "E09",
+    "title": "Battery management for a campus solar cart",
+    "department": "Electrical",
+    "year": 2020,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "Cell voltage and temperature monitoring protect a lithium battery pack under repeated discharges. The circuit balances cells while the cart is parked on its solar charger."
+  },
+  {
+    "id": "E10",
+    "title": "Bidirectional inverter protection in an islanded campus microgrid",
+    "department": "Electrical",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "restricted",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "This article validates anti-islanding relays and short-circuit protection for a bidirectional inverter. The inverter connects a battery bank to the campus microgrid."
+  },
+  {
+    "id": "E11",
+    "title": "Improving wind turbine converter efficiency",
+    "department": "Electrical",
+    "year": 2022,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. S. Bose",
+    "abstract": "A switching converter was redesigned to reduce conduction losses in a small wind turbine. A dynamometer emulates variable rotor speeds and gusts."
+  },
+  {
+    "id": "E12",
+    "title": "Thermal load shifting in campus buildings",
+    "department": "Electrical",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. N. Shah",
+    "abstract": "A programmable controller staggers air-conditioning loads when the building approaches peak electrical demand. Energy measurements compare room comfort and peak demand."
+  },
+  {
+    "id": "R01",
+    "title": "Long-range soil telemetry for dryland farms",
+    "department": "ECE",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "Low-power LoRa sensor nodes send soil-moisture readings from field plots to a solar gateway. Field tests measure radio range, battery life and packet delivery over uneven terrain."
+  },
+  {
+    "id": "R02",
+    "title": "Wireless soil and weather monitoring in orchards",
+    "department": "ECE",
+    "year": 2022,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "A network of buried moisture probes and a low-power radio gateway records field conditions in remote orchards. Sampling frequency and sleep intervals balance battery drain and reporting delay."
+  },
+  {
+    "id": "R03",
+    "title": "Wearable fall alarms with edge classification",
+    "department": "ECE",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. T. Das",
+    "abstract": "An accelerometer and a small embedded processor distinguish falls from everyday movements. The study measures detection rate, false alarms and on-device power use."
+  },
+  {
+    "id": "R04",
+    "title": "A campus shuttle tracker using GPS and GSM",
+    "department": "ECE",
+    "year": 2023,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. T. Das",
+    "abstract": "A microcontroller reports vehicle location at regular intervals over a cellular link. The station display uses successive position updates to estimate shuttle arrival time."
+  },
+  {
+    "id": "R05",
+    "title": "Evaluating packet loss in indoor mesh networks",
+    "department": "ECE",
+    "year": 2021,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "The paper compares two low-power radio protocols within a concrete campus building. Measurements characterise link stability in stairwells, labs and long corridors."
+  },
+  {
+    "id": "R06",
+    "title": "Embedded vibration sensing on electric motor drives",
+    "department": "ECE",
+    "year": 2024,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. T. Das",
+    "abstract": "A miniature accelerometer and a microcontroller capture bearing vibration at the motor housing. Lightweight classification on the device flags unusual frequency patterns locally."
+  },
+  {
+    "id": "R07",
+    "title": "Radio beacons for monitoring rising streams",
+    "department": "ECE",
+    "year": 2025,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "Battery-operated ultrasonic level sensors transmit stream height while it rains. A gateway relays messages when the water level exceeds the warning line."
+  },
+  {
+    "id": "R08",
+    "title": "Low-noise front end for a portable ECG",
+    "department": "ECE",
+    "year": 2023,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. T. Das",
+    "abstract": "An analogue amplifier and rejection filter isolate cardiac signals under mains interference. The thesis measures power use and noise with a wearable electrode arrangement."
+  },
+  {
+    "id": "R09",
+    "title": "Channel selection for campus wireless laboratories",
+    "department": "ECE",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "An interference survey guided dynamic channel switching for student wireless testbeds. Experiments report throughput, link reliability and adjacent-channel contention."
+  },
+  {
+    "id": "R10",
+    "title": "RF fingerprinting of laboratory radio transmitters",
+    "department": "ECE",
+    "year": 2024,
+    "doc_type": "paper",
+    "access": "restricted",
+    "supervisor": "Dr. T. Das",
+    "abstract": "A deep classifier identifies individual campus radio transmitters by subtle hardware imperfections in emitted waveforms. The study evaluates transmitter fingerprinting using raw radio samples."
+  },
+  {
+    "id": "R11",
+    "title": "Infrared people counting at lab entrances",
+    "department": "ECE",
+    "year": 2020,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. T. Das",
+    "abstract": "Paired break-beam sensors estimate occupancy by observing the order of interruption. The prototype compares counts against manually recorded entrance traffic."
+  },
+  {
+    "id": "R12",
+    "title": "Energy-aware scheduling for environmental sensor networks",
+    "department": "ECE",
+    "year": 2022,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. L. Fernandes",
+    "abstract": "A time-slot scheduler reduces idle listening for battery-operated temperature and humidity nodes. The evaluation reports packet reliability and battery lifetime."
+  },
+  {
+    "id": "S01",
+    "title": "Classifying machine faults from motor vibration",
+    "department": "Computer Science",
+    "year": 2023,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "Supervised models identify worn bearings in factory equipment from vibration windows. The thesis compares feature-based classifiers against a small neural network across operating speeds."
+  },
+  {
+    "id": "S02",
+    "title": "Generalising fault classifiers to unseen industrial motors",
+    "department": "Computer Science",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "A domain adaptation method transfers bearing-condition labels to electric motors absent from training. The authors report test performance when load and equipment change."
+  },
+  {
+    "id": "S03",
+    "title": "Campus paper discovery with sentence embeddings",
+    "department": "Computer Science",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "An interface ranks engineering abstracts by cosine similarity between text embeddings. Students compared relevance for paraphrased queries against conventional keyword indexing."
+  },
+  {
+    "id": "S04",
+    "title": "Detecting plant leaf disease in phone photographs",
+    "department": "Computer Science",
+    "year": 2022,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "A convolutional model identifies crop disease from leaf images captured in the field. Augmentation experiments show how performance changes with blur and variable lighting."
+  },
+  {
+    "id": "S05",
+    "title": "Interpretable screening of crop disease images",
+    "department": "Computer Science",
+    "year": 2025,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "A vision classifier recognises leaf blight and rust while producing a heatmap of affected regions. The thesis checks whether highlighted image regions include visible symptoms."
+  },
+  {
+    "id": "S06",
+    "title": "Accountable chat help for campus services",
+    "department": "Computer Science",
+    "year": 2024,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "The prototype retrieves handbook passages before drafting answers to student questions. Each response displays a source section and declines queries outside the published handbook."
+  },
+  {
+    "id": "S07",
+    "title": "Bus arrival prediction from campus GPS traces",
+    "department": "Computer Science",
+    "year": 2021,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "A time-series model forecasts shuttle arrival using historical traffic, stop sequences and GPS positions. The project compares predictions against the published timetable."
+  },
+  {
+    "id": "S08",
+    "title": "Autocorrect for Marathi student essays",
+    "department": "Computer Science",
+    "year": 2020,
+    "doc_type": "thesis",
+    "access": "open",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "A statistical language model ranks suggested spellings for Marathi words. The evaluation distinguishes typing mistakes from dialectal variation in a collection of classroom essays."
+  },
+  {
+    "id": "S09",
+    "title": "Reducing storage cost with deduplicated backups",
+    "department": "Computer Science",
+    "year": 2025,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "A block-level indexing scheme stores only one copy of repeated blocks in incremental file backups. The paper measures compression and recovery times for teaching datasets."
+  },
+  {
+    "id": "S10",
+    "title": "Campus exam timetable constraint solver",
+    "department": "Computer Science",
+    "year": 2025,
+    "doc_type": "project",
+    "access": "restricted",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "A constraint programming solver schedules campus examinations into rooms without student clashes. The prototype ingests student enrolments and balances invigilator assignments."
+  },
+  {
+    "id": "S11",
+    "title": "Measuring bias in automated essay grading",
+    "department": "Computer Science",
+    "year": 2023,
+    "doc_type": "paper",
+    "access": "open",
+    "supervisor": "Dr. M. Kapoor",
+    "abstract": "Researchers audited a language model that grades student writing and compared errors across language backgrounds. A blinded panel adjudicated disagreements."
+  },
+  {
+    "id": "S12",
+    "title": "Rainfall prediction from regional weather records",
+    "department": "Computer Science",
+    "year": 2022,
+    "doc_type": "project",
+    "access": "open",
+    "supervisor": "Dr. J. Krishnan",
+    "abstract": "A recurrent model predicts hourly precipitation using recent weather station data. The prototype compares error with a baseline based on the previous day's rainfall."
+  }
+]

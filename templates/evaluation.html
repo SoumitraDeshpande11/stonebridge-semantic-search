@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Retrieval Evaluation{% endblock %}
+
+{% macro metrics(scope) %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Top-k</th><th scope="col">Strategy</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">MRR</th></tr></thead>
+    <tbody>
+      {% for row in summary.metrics if row.scope == scope %}
+        <tr class="{% if row.strategy == 'pre' %}highlight{% endif %}">
+          <td>{{ row.k }}</td><td>{{ {'unfiltered': 'No metadata filters', 'pre': 'Filter before ranking', 'post': 'Filter after ranking'}[row.strategy] }}</td>
+          <td>{{ '%.3f'|format(row.precision) }}</td><td>{{ '%.3f'|format(row.recall) }}</td><td>{{ '%.3f'|format(row.reciprocal_rank) }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endmacro %}
+
+{% block content %}
+<main>
+  <section class="hero report-hero">
+    <div class="frame hero-inner">
+      <div class="hero-copy">
+        <h1>Retrieval evaluation</h1>
+        {% if summary %}<p>{{ summary.total_queries }} labelled queries against {{ summary.corpus_documents }} sample research records.</p>{% endif %}
+      </div>
+    </div>
+  </section>
+  <div class="frame report">
+    {% if summary %}
+      {% set comparison = summary.comparison %}
+      {% set threshold = summary.threshold %}
+      {% set access = summary.access %}
+      <div class="stats">
+        <article><span>Solar pump example</span><strong>{{ comparison.pre_ids|length }} vs {{ comparison.post_ids|length }}</strong><p>Results when filtering before vs. after ranking</p></article>
+        <article><span>Queries without matches</span><strong>{{ threshold.declined_after }} / {{ summary.no_answer_queries }}</strong><p>Returned no results with the cosine cutoff enabled</p></article>
+        <article><span>Restricted results</span><strong>{{ access.restricted_student_results }}</strong><p>Across {{ access.student_checks }} student access checks</p></article>
+      </div>
+      <section class="report-panel">
+        <h2>Does filter timing matter?</h2>
+        <p>For “{{ comparison.query }}”, the first {{ comparison.k }} student-visible matches were {{ comparison.unfiltered_ids|join(', ') }}. {{ comparison.post_ids|join(', ') }} remained after filtering to {{ comparison.filters.department }}. Applying the filter first returned {{ comparison.pre_ids|join(', ') }}.</p>
+        <a class="text-link" href="{{ url_for('home', q=comparison.query, k=comparison.k, **comparison.filters) }}">Try the same search <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="report-panel">
+        <h2>Ranking quality</h2>
+        <p>Mean scores across {{ summary.answerable_queries }} answerable queries. Precision uses the requested k. Recall uses the number of labelled relevant documents. MRR is the mean of the reciprocal rank of the first relevant result within k.</p>
+        {{ metrics('all_answerable') }}
+        <details>
+          <summary>Show the {{ summary.filter_queries }} filter-dependent queries as a separate group</summary>
+          {{ metrics('filter_required') }}
+        </details>
+      </section>
+      <section class="report-panel">
+        <h2>Low-similarity queries</h2>
+        <p>A cutoff of {{ '%.4f'|format(threshold.cutoff) }} came from a separate 10-query calibration set. At k = 5, the cutoff preserved at least one relevant result for {{ threshold.queries_with_relevant_hit_after }} of {{ summary.answerable_queries }} answerable queries, compared with {{ threshold.queries_with_relevant_hit_before }} before the cutoff.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Query with no relevant open record</th><th scope="col">Top score</th><th scope="col">Results before</th><th scope="col">Results after</th></tr></thead>
+          <tbody>{% for row in threshold.no_answer_examples %}
+            <tr><td>{{ row.query }}</td><td>{{ '%.3f'|format(row.top_score) }}</td><td>{{ row.returned_before }}</td><td>{{ row.returned_after }}</td></tr>
+          {% endfor %}</tbody>
+        </table></div>
+      </section>
+      <section class="report-panel">
+        <h2>Student access</h2>
+        <p>In the local evaluation control, all {{ access.restricted_top_matches_in_control }} probes ranked their matching restricted record first. The student search excluded those records before scoring in both filter modes.</p>
+      </section>
+    {% else %}
+      <p>Run <code>uv run --locked python evaluate.py</code> to generate the evaluation results.</p>
+    {% endif %}
+  </div>
+</main>
+{% endblock %}

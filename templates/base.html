@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Research Repository{% endblock %} · Stonebridge</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="{{ url_for('home') }}">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span><strong>Stonebridge</strong><small>ENGINEERING COLLEGE</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="{{ url_for('home') }}" {% if page == 'search' %}aria-current="page"{% endif %}>Repository</a>
+        <a href="{{ url_for('evaluation') }}" {% if page == 'evaluation' %}aria-current="page"{% endif %}>Evaluation</a>
+      </nav>
+      <span class="mode"><span aria-hidden="true"></span> Student view</span>
+    </div>
+  </header>
+  {% block content %}{% endblock %}
+  <footer class="frame footer"><span>Stonebridge Engineering College</span><span>Case study 85 · Sample repository</span></footer>
+</body>
+</html>

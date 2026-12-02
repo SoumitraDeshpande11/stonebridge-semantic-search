@@ -1,0 +1,225 @@
+[
+  {
+    "id": "Q01",
+    "query": "Earlier work on solar pumps for farms",
+    "filters": {
+      "department": "Mechanical"
+    },
+    "relevant_ids": [
+      "M01",
+      "M02",
+      "M03"
+    ]
+  },
+  {
+    "id": "Q02",
+    "query": "Low-cost water filtration for villages",
+    "filters": {
+      "department": "Civil"
+    },
+    "relevant_ids": [
+      "C01",
+      "C02"
+    ]
+  },
+  {
+    "id": "Q03",
+    "query": "Machine learning for fault detection in motors",
+    "filters": {},
+    "relevant_ids": [
+      "S01",
+      "S02",
+      "R06"
+    ]
+  },
+  {
+    "id": "Q04",
+    "query": "How do remote farms report soil dampness without Wi-Fi?",
+    "filters": {
+      "department": "ECE"
+    },
+    "relevant_ids": [
+      "R01",
+      "R02"
+    ]
+  },
+  {
+    "id": "Q05",
+    "query": "A low-cost way to keep brick classrooms from failing in earthquakes",
+    "filters": {},
+    "relevant_ids": [
+      "C06"
+    ]
+  },
+  {
+    "id": "Q06",
+    "query": "Student-built electronics that tell me when the shuttle will arrive",
+    "filters": {
+      "department": "ECE",
+      "doc_type": "project"
+    },
+    "relevant_ids": [
+      "R04"
+    ]
+  },
+  {
+    "id": "Q07",
+    "query": "Can a phone picture tell which disease a crop leaf has?",
+    "filters": {},
+    "relevant_ids": [
+      "S04",
+      "S05"
+    ]
+  },
+  {
+    "id": "Q08",
+    "query": "Electric scooter batteries losing capacity after repeated charging",
+    "filters": {
+      "department": "Electrical",
+      "year_from": 2024
+    },
+    "relevant_ids": [
+      "E05"
+    ]
+  },
+  {
+    "id": "Q09",
+    "query": "Storing rain from campus roofs to use in toilets",
+    "filters": {},
+    "relevant_ids": [
+      "C05"
+    ]
+  },
+  {
+    "id": "Q10",
+    "query": "Recent 2025 research on leaf disease models that explain their decisions",
+    "filters": {
+      "year_from": 2025,
+      "year_to": 2025,
+      "doc_type": "thesis"
+    },
+    "relevant_ids": [
+      "S05"
+    ]
+  },
+  {
+    "id": "Q11",
+    "query": "Extracting useful energy from a diesel exhaust",
+    "filters": {},
+    "relevant_ids": [
+      "M06"
+    ]
+  },
+  {
+    "id": "Q12",
+    "query": "Which storm drains flood first after heavy rain in a city?",
+    "filters": {},
+    "relevant_ids": [
+      "C03"
+    ]
+  },
+  {
+    "id": "Q13",
+    "query": "Examples of searching engineering papers when the wording is different",
+    "filters": {},
+    "relevant_ids": [
+      "S03"
+    ]
+  },
+  {
+    "id": "Q14",
+    "query": "Computer models that predict arrival times using past bus journeys",
+    "filters": {
+      "department": "Computer Science"
+    },
+    "relevant_ids": [
+      "S07"
+    ]
+  },
+  {
+    "id": "Q15",
+    "query": "Keeping medicines cold while transporting them in hot weather",
+    "filters": {},
+    "relevant_ids": [
+      "M08"
+    ]
+  },
+  {
+    "id": "Q16",
+    "query": "Using building rubble as aggregate in new concrete",
+    "filters": {
+      "doc_type": "thesis"
+    },
+    "relevant_ids": [
+      "C04"
+    ]
+  },
+  {
+    "id": "Q17",
+    "query": "Helpdesk answers that point students to the original handbook section",
+    "filters": {},
+    "relevant_ids": [
+      "S06"
+    ]
+  },
+  {
+    "id": "Q18",
+    "query": "Using a wetland to clean wastewater from a housing block",
+    "filters": {
+      "department": "Civil",
+      "supervisor": "Dr. R. Menon"
+    },
+    "relevant_ids": [
+      "C09"
+    ]
+  },
+  {
+    "id": "Q19",
+    "query": "Finding bearing defects from the way a pump shakes",
+    "filters": {
+      "department": "Mechanical",
+      "access": "open"
+    },
+    "relevant_ids": [
+      "M04"
+    ]
+  },
+  {
+    "id": "Q20",
+    "query": "Reducing how often remote monitoring nodes listen to the radio",
+    "filters": {},
+    "relevant_ids": [
+      "R12"
+    ]
+  },
+  {
+    "id": "Q21",
+    "query": "How do tide gauges measure sea-level rise in the Arctic?",
+    "filters": {},
+    "relevant_ids": []
+  },
+  {
+    "id": "Q22",
+    "query": "Where are the studies on cataloguing painted Roman pottery?",
+    "filters": {},
+    "relevant_ids": []
+  },
+  {
+    "id": "Q23",
+    "query": "Which study compares hydraulic fracturing fluids in shale wells?",
+    "filters": {},
+    "relevant_ids": []
+  },
+  {
+    "id": "Q24",
+    "query": "Are there studies on end-of-life recycling of EV lithium batteries?",
+    "filters": {},
+    "relevant_ids": []
+  },
+  {
+    "id": "Q25",
+    "query": "How does automatic invigilator assignment avoid examination timetable clashes?",
+    "filters": {},
+    "relevant_ids": []
+  }
+]

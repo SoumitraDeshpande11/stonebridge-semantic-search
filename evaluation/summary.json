@@ -1,0 +1,365 @@
+{
+  "model": "model_qint8_arm64.onnx",
+  "corpus_documents": 60,
+  "open_documents": 55,
+  "total_queries": 25,
+  "answerable_queries": 20,
+  "filter_queries": 10,
+  "no_answer_queries": 5,
+  "metrics": [
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 3,
+      "strategy": "unfiltered",
+      "precision": 0.39999999999999997,
+      "recall": 0.95,
+      "reciprocal_rank": 0.95
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 3,
+      "strategy": "pre",
+      "precision": 0.4333333333333333,
+      "recall": 0.9833333333333333,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 3,
+      "strategy": "post",
+      "precision": 0.39999999999999997,
+      "recall": 0.95,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 5,
+      "strategy": "unfiltered",
+      "precision": 0.26,
+      "recall": 0.9833333333333333,
+      "reciprocal_rank": 0.95
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 5,
+      "strategy": "pre",
+      "precision": 0.27,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 5,
+      "strategy": "post",
+      "precision": 0.26,
+      "recall": 0.9833333333333333,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 10,
+      "strategy": "unfiltered",
+      "precision": 0.135,
+      "recall": 1.0,
+      "reciprocal_rank": 0.95
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 10,
+      "strategy": "pre",
+      "precision": 0.135,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 10,
+      "strategy": "post",
+      "precision": 0.135,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 20,
+      "strategy": "unfiltered",
+      "precision": 0.0675,
+      "recall": 1.0,
+      "reciprocal_rank": 0.95
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 20,
+      "strategy": "pre",
+      "precision": 0.0675,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "all_answerable",
+      "queries": 20,
+      "k": 20,
+      "strategy": "post",
+      "precision": 0.0675,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 3,
+      "strategy": "unfiltered",
+      "precision": 0.39999999999999997,
+      "recall": 0.9333333333333333,
+      "reciprocal_rank": 0.9
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 3,
+      "strategy": "pre",
+      "precision": 0.4666666666666667,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 3,
+      "strategy": "post",
+      "precision": 0.39999999999999997,
+      "recall": 0.9333333333333333,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 5,
+      "strategy": "unfiltered",
+      "precision": 0.26,
+      "recall": 0.9666666666666667,
+      "reciprocal_rank": 0.9
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 5,
+      "strategy": "pre",
+      "precision": 0.28,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 5,
+      "strategy": "post",
+      "precision": 0.26,
+      "recall": 0.9666666666666667,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 10,
+      "strategy": "unfiltered",
+      "precision": 0.14,
+      "recall": 1.0,
+      "reciprocal_rank": 0.9
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 10,
+      "strategy": "pre",
+      "precision": 0.14,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 10,
+      "strategy": "post",
+      "precision": 0.14,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 20,
+      "strategy": "unfiltered",
+      "precision": 0.07,
+      "recall": 1.0,
+      "reciprocal_rank": 0.9
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 20,
+      "strategy": "pre",
+      "precision": 0.07,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "scope": "filter_required",
+      "queries": 10,
+      "k": 20,
+      "strategy": "post",
+      "precision": 0.07,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    }
+  ],
+  "comparison": {
+    "query": "Earlier work on solar pumps for farms",
+    "k": 3,
+    "filters": {
+      "department": "Mechanical"
+    },
+    "unfiltered_ids": [
+      "E03",
+      "M02",
+      "E01"
+    ],
+    "pre_ids": [
+      "M02",
+      "M03",
+      "M01"
+    ],
+    "post_ids": [
+      "M02"
+    ]
+  },
+  "threshold": {
+    "cutoff": 0.4556,
+    "calibration_accuracy": 1.0,
+    "calibration": [
+      {
+        "query": "How are spellings corrected in Marathi?",
+        "has_relevant_document": true,
+        "top_score": 0.6597818732261658
+      },
+      {
+        "query": "Estimate how many students enter a room with a light beam",
+        "has_relevant_document": true,
+        "top_score": 0.5235182642936707
+      },
+      {
+        "query": "Find rusted reinforcement in an old bridge",
+        "has_relevant_document": true,
+        "top_score": 0.5931422710418701
+      },
+      {
+        "query": "How can we predict light rain with historical weather data?",
+        "has_relevant_document": true,
+        "top_score": 0.6712727546691895
+      },
+      {
+        "query": "Use a pedal-driven device to remove kernels from corn",
+        "has_relevant_document": true,
+        "top_score": 0.5228914022445679
+      },
+      {
+        "query": "Music theory exercises about baroque counterpoint",
+        "has_relevant_document": false,
+        "top_score": 0.14611829817295074
+      },
+      {
+        "query": "Restoring rare books damaged by mould",
+        "has_relevant_document": false,
+        "top_score": 0.3187938928604126
+      },
+      {
+        "query": "Pest management for greenhouse tomatoes",
+        "has_relevant_document": false,
+        "top_score": 0.33799558877944946
+      },
+      {
+        "query": "Operations of offshore desalination platforms",
+        "has_relevant_document": false,
+        "top_score": 0.388347327709198
+      },
+      {
+        "query": "Social media use by first-year nursing students",
+        "has_relevant_document": false,
+        "top_score": 0.25688034296035767
+      }
+    ],
+    "declined_before": 0,
+    "declined_after": 4,
+    "queries_with_relevant_hit_before": 20,
+    "queries_with_relevant_hit_after": 18,
+    "no_answer_examples": [
+      {
+        "id": "Q21",
+        "query": "How do tide gauges measure sea-level rise in the Arctic?",
+        "answerable": false,
+        "top_score": 0.34786349534988403,
+        "returned_before": 5,
+        "returned_after": 0,
+        "relevant_before": 0,
+        "relevant_after": 0
+      },
+      {
+        "id": "Q22",
+        "query": "Where are the studies on cataloguing painted Roman pottery?",
+        "answerable": false,
+        "top_score": 0.16457302868366241,
+        "returned_before": 5,
+        "returned_after": 0,
+        "relevant_before": 0,
+        "relevant_after": 0
+      },
+      {
+        "id": "Q23",
+        "query": "Which study compares hydraulic fracturing fluids in shale wells?",
+        "answerable": false,
+        "top_score": 0.31153780221939087,
+        "returned_before": 5,
+        "returned_after": 0,
+        "relevant_before": 0,
+        "relevant_after": 0
+      },
+      {
+        "id": "Q24",
+        "query": "Are there studies on end-of-life recycling of EV lithium batteries?",
+        "answerable": false,
+        "top_score": 0.5872039794921875,
+        "returned_before": 5,
+        "returned_after": 1,
+        "relevant_before": 0,
+        "relevant_after": 0
+      },
+      {
+        "id": "Q25",
+        "query": "How does automatic invigilator assignment avoid examination timetable clashes?",
+        "answerable": false,
+        "top_score": 0.3076363205909729,
+        "returned_before": 5,
+        "returned_after": 0,
+        "relevant_before": 0,
+        "relevant_after": 0
+      }
+    ]
+  },
+  "access": {
+    "restricted_documents": 5,
+    "restricted_top_matches_in_control": 5,
+    "student_checks": 80,
+    "restricted_student_results": 0
+  }
+}

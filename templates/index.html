@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block content %}
+<main>
+  <form method="get" action="{{ url_for('home') }}">
+    <section class="hero">
+      <div class="frame hero-inner">
+        <div class="hero-copy">
+          <h1>Research repository</h1>
+          <p>Find theses, projects, and papers by describing what you’re looking for.</p>
+        </div>
+        <div class="hero-count"><strong>{{ count }}</strong><span>open research<br>records</span></div>
+        <div class="search-bar">
+          <label class="sr-only" for="query">Search research abstracts</label>
+          <span class="lens" aria-hidden="true"></span>
+          <input id="query" name="q" value="{{ params.q }}" type="search" maxlength="400" required placeholder="Search research abstracts">
+          <button type="submit">Search <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="examples">
+          <span>Try a search</span>
+          {% for label, args in examples %}
+            <a href="{{ url_for('home', **args) }}">{{ label }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    <div class="frame workspace">
+      <aside class="filter-panel" aria-label="Filters">
+        <div class="filter-heading"><h2>Filters</h2><a href="{{ url_for('home', q=params.q) }}">Reset</a></div>
+        {% for field, title in [('department', 'Department'), ('doc_type', 'Document type')] %}
+          <label class="control">{{ title }}
+            <select name="{{ field }}">
+              <option value="">All {{ 'departments' if field == 'department' else 'types' }}</option>
+              {% for value in options[field] %}
+                <option value="{{ value }}" {% if params[field] == value %}selected{% endif %}>{{ value|title if field == 'doc_type' else value }}</option>
+              {% endfor %}
+            </select>
+          </label>
+        {% endfor %}
+        <fieldset class="year-fields">
+          <legend>Publication year</legend>
+          <div>
+            {% for field, label in [('year_from', 'From'), ('year_to', 'To')] %}
+              <label class="control">
+                <span class="sr-only">{{ label }} year</span>
+                <select name="{{ field }}">
+                  <option value="">{{ label }}</option>
+                  {% for year in options.year %}
+                    <option value="{{ year }}" {% if params[field] == year|string %}selected{% endif %}>{{ year }}</option>
+                  {% endfor %}
+                </select>
+              </label>
+            {% endfor %}
+          </div>
+        </fieldset>
+        <label class="control">Supervisor
+          <select name="supervisor">
+            <option value="">Any supervisor</option>
+            {% for supervisor in options.supervisor %}
+              <option {% if params.supervisor == supervisor %}selected{% endif %}>{{ supervisor }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <div class="filter-divider"></div>
+        <label class="control">Result limit
+          <select name="k">
+            {% for k in [3, 5, 10, 20] %}
+              <option value="{{ k }}" {% if params.k == k|string %}selected{% endif %}>Top {{ k }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label class="control">Filter timing
+          <select name="strategy">
+            <option value="pre" {% if params.strategy == 'pre' %}selected{% endif %}>Before ranking</option>
+            <option value="post" {% if params.strategy == 'post' %}selected{% endif %}>After ranking</option>
+          </select>
+        </label>
+        {% if cutoff is not none %}
+          <label class="checkbox"><input type="checkbox" name="threshold" {% if params.threshold == 'on' %}checked{% endif %}><span>Hide weak matches <small>{{ '%.4f'|format(cutoff) }} cosine cutoff</small></span></label>
+        {% endif %}
+        <button class="apply" type="submit">Apply filters</button>
+      </aside>
+
+      <section class="results" aria-labelledby="results-heading">
+        <div class="results-heading">
+          <div>
+            <h2 id="results-heading">Search results</h2>
+            <p>{% if error %}Review your query and filters{% else %}{{ results|length }} {{ 'result' if results|length == 1 else 'results' }} for <span>“{{ params.q|trim }}”</span>{% endif %}</p>
+          </div>
+          <span class="result-sort" title="Cosine similarity ranks results from highest to lowest">By relevance <span aria-hidden="true">↓</span></span>
+        </div>
+        {% if error %}
+          <div class="empty" role="alert"><h3>Search couldn’t run</h3><p>{{ error }}</p></div>
+        {% elif not results %}
+          <div class="empty"><h3>No matching research</h3><p>Try different wording, broaden your filters, or turn off the similarity cutoff.</p></div>
+        {% else %}
+          <ol class="result-list">
+            {% for hit in results %}
+              {% set doc = hit.document %}
+              <li class="result" data-doc-id="{{ doc.id }}">
+                <div class="result-top">
+                  <div class="metadata"><span class="type">{{ doc.doc_type|title }}</span><span>{{ doc.department }}</span><span>{{ doc.year }}</span></div>
+                  <span class="score" title="Cosine similarity score"><span aria-hidden="true">◈</span> {{ '%.3f'|format(hit.score) }}</span>
+                </div>
+                <h3>{{ doc.title }}</h3>
+                <p>{{ doc.abstract }}</p>
+                <div class="result-foot"><span>{{ doc.supervisor }}</span><span>{{ doc.id }}</span></div>
+              </li>
+            {% endfor %}
+          </ol>
+        {% endif %}
+      </section>
+    </div>
+  </form>
+</main>
+{% endblock %}
